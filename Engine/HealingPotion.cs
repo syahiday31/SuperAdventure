@@ -6,11 +6,8 @@ using System.Threading.Tasks;
 
 namespace Engine
 {
-    internal class HealingPotion
+    public class HealingPotion : Item
     {
-        public int id { get; set; }
-        public string name { get; set; }
-        public string pluralname { get; set; }
         public int amountToHeal { get; set; }
 
     }

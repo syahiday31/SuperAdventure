@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace Engine
 {
-    internal class Quest
+    public class Quest
     {
         public int id { get; set; }
         public string name { get; set; }

@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace Engine
 {
-    internal class Item
+    public class Item
     {
         public int id { get; set; }
         public string name { get; set; }
