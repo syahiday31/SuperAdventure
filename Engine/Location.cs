@@ -10,7 +10,7 @@ namespace Engine
     {
         public int ID { get; set; }
         public string Name { get; set; }
-        public string PluralName { get; set; }
+        public string NamePlural { get; set; }
         public string Description { get; set; }
 
         public Location(int id, string name, string description)
