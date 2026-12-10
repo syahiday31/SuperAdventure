@@ -1,4 +1,4 @@
 <Solution>
-  <Project Path="Engine/Engine.csproj" />
-  <Project Path="SuperAdventure/SuperAdventure.csproj" />
+  <Project Path="Engine/Engine.csproj" Id="f52f2e6d-824e-4e99-981e-919113eb0826" />
+  <Project Path="SuperAdventure/SuperAdventure.csproj" Id="ff8dedbc-2966-42f7-a688-5fd8e992ebe4" />
 </Solution>
