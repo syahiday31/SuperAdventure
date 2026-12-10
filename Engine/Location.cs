@@ -8,9 +8,17 @@ namespace Engine
 {
     public class Location
     {
-        public int id { get; set; }
-        public string name { get; set; }
-        public string pluralname { get; set; }
+        public int ID { get; set; }
+        public string Name { get; set; }
+        public string PluralName { get; set; }
+        public string Description { get; set; }
+
+        public Location(int id, string name, string description)
+        {
+            ID = id;
+            Name = name;
+            Description = description;
+        }
 
     }
 }

@@ -20,6 +20,8 @@ namespace SuperAdventure
 
             _player = new Player();
 
+            Location location = new Location(1, "Home", "This is your house.");
+
             _player.CurrentHitPoints = 10;
             _player.MaximumHitPoints = 20;
             _player.Gold = 20;
