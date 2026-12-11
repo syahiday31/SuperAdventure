@@ -6,14 +6,14 @@ using System.Threading.Tasks;
 
 namespace Engine
 {
-    internal class LootItem
+    public class LootItem
     {
-        public Item Detailes { get; set; }
+        public Item Details { get; set; }
         public int DropPercentage { get; set; }
         public bool IsDefaultItem { get; set; }
         public LootItem(Item details, int dropPercentage, bool isDefaultItem)
         {
-            Detailes = details;
+            Details = details;
             DropPercentage = dropPercentage;
             IsDefaultItem = isDefaultItem;
         }
