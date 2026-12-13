@@ -33,5 +33,10 @@ namespace SuperAdventure
             lblExperience.Text = _player.ExperiencePoints.ToString();
             lblLevel.Text = _player.Level.ToString();
         }
+
+        private void btnNorth_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
