@@ -40,7 +40,7 @@
             this.cboWeapons = new System.Windows.Forms.ComboBox();
             this.cboPotions = new System.Windows.Forms.ComboBox();
             this.btnUseWeapon = new System.Windows.Forms.Button();
-            this.btnUsePotions = new System.Windows.Forms.Button();
+            this.btnUsePotion = new System.Windows.Forms.Button();
             this.btnNorth = new System.Windows.Forms.Button();
             this.btnEast = new System.Windows.Forms.Button();
             this.btnSouth = new System.Windows.Forms.Button();
@@ -154,16 +154,18 @@
             this.btnUseWeapon.TabIndex = 11;
             this.btnUseWeapon.Text = "Use";
             this.btnUseWeapon.UseVisualStyleBackColor = true;
+            this.btnUseWeapon.Click += new System.EventHandler(this.btnUseWeapon_Click);
+            //
+            // btnUsePotion
             // 
-            // btnUsePotions
-            // 
-            this.btnUsePotions.Location = new System.Drawing.Point(620, 593);
-            this.btnUsePotions.Name = "btnUsePotions";
-            this.btnUsePotions.Size = new System.Drawing.Size(75, 23);
-            this.btnUsePotions.TabIndex = 12;
-            this.btnUsePotions.Text = "Use";
-            this.btnUsePotions.UseVisualStyleBackColor = true;
-            // 
+            this.btnUsePotion.Location = new System.Drawing.Point(620, 593);
+            this.btnUsePotion.Name = "btnUsePotion";
+            this.btnUsePotion.Size = new System.Drawing.Size(75, 23);
+            this.btnUsePotion.TabIndex = 12;
+            this.btnUsePotion.Text = "Use";
+            this.btnUsePotion.UseVisualStyleBackColor = true;
+            this.btnUsePotion.Click += new System.EventHandler(this.btnUsePotion_Click);
+            //
             // btnNorth
             // 
             this.btnNorth.Location = new System.Drawing.Point(493, 433);
@@ -268,7 +270,7 @@
             this.Controls.Add(this.btnSouth);
             this.Controls.Add(this.btnEast);
             this.Controls.Add(this.btnNorth);
-            this.Controls.Add(this.btnUsePotions);
+            this.Controls.Add(this.btnUsePotion);
             this.Controls.Add(this.btnUseWeapon);
             this.Controls.Add(this.cboPotions);
             this.Controls.Add(this.cboWeapons);
@@ -304,7 +306,7 @@
         private System.Windows.Forms.ComboBox cboWeapons;
         private System.Windows.Forms.ComboBox cboPotions;
         private System.Windows.Forms.Button btnUseWeapon;
-        private System.Windows.Forms.Button btnUsePotions;
+        private System.Windows.Forms.Button btnUsePotion;
         private System.Windows.Forms.Button btnNorth;
         private System.Windows.Forms.Button btnEast;
         private System.Windows.Forms.Button btnSouth;
